@@ -1,0 +1,23 @@
+# Data and model artifacts
+data/raw/
+models/
+*.pkl
+*.parquet
+*.joblib
+
+# Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+
+# Tooling / IDE
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store

@@ -1,0 +1,13 @@
+pandas
+numpy
+scikit-learn
+pymorphy3
+nltk
+matplotlib
+seaborn
+pyarrow
+joblib
+datasets
+huggingface_hub
+streamlit
+pytest
